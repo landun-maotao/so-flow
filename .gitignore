@@ -1,0 +1,4 @@
+# Temp artifacts
+.agent-templates/
+__pycache__/
+*.pyc
